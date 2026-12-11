@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light';
+    } catch (_) {}
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="진예규 포트폴리오 · 학력, 자격증, 네트워크 운영 경험 및 개인 프로젝트">
+  <link rel="canonical" href="https://teriyakki-jin.github.io/network/">
+  <link rel="stylesheet" href="portfolio.css">
+  <title>진예규 · 포트폴리오</title>
+</head>
+<body>
+  <div class="portfolio-hero-background" aria-hidden="true">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-orb hero-orb-purple"></div>
+    <div class="hero-orb hero-orb-sky"></div>
+    <div class="hero-orb hero-orb-violet"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="page-width site-header-inner">
+      <a class="site-name" href="#profile">진예규</a>
+      <nav class="site-links" aria-label="외부 링크와 화면 설정">
+        <a href="https://teriyakki-jin.github.io/">전체 포트폴리오</a>
+        <a href="https://github.com/teriyakki-jin">GitHub</a>
+        <button type="button" id="theme-toggle" hidden>밝은 테마</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-width">
+    <div class="interview-layout">
+      <section class="profile" id="profile" aria-labelledby="profile-title">
+        <h1 id="profile-title">진예규</h1>
+        <img class="profile-portrait" src="images/profile-portrait.webp" width="1086" height="1448" decoding="async" alt="진예규 프로필 사진">
+        <dl class="profile-facts">
+          <div><dt>학력</dt><dd>부산대학교 컴퓨터공학 졸업</dd></div>
+          <div><dt>자격증</dt><dd>정보처리기사 · SQLD · ADsP</dd></div>
+          <div><dt>역량</dt><dd>네트워크 구축 지원, 장비 점검, 장애 대응, Python 자동화</dd></div>
+        </dl>
+      </section>
+
+      <nav class="agenda" aria-labelledby="agenda-title">
+        <div class="agenda-header">
+          <h2 id="agenda-title">발표 목차</h2>
+          <time datetime="PT4M30S">4분 30초</time>
+        </div>
+        <ol>
+          <li><a href="#profile"><span>자기소개</span><time datetime="PT20S">20초</time></a></li>
+          <li><a href="#military"><span>군 전산정비병</span><time datetime="PT40S">40초</time></a></li>
+          <li><a href="#wooriet"><span>우리아이티</span><time datetime="PT60S">60초</time></a></li>
+          <li><a href="#kwater"><span>한국수자원공사</span><time datetime="PT90S">90초</time></a></li>
+          <li><a href="#projects"><span>개인 프로젝트</span><time datetime="PT60S">60초</time></a></li>
+        </ol>
+      </nav>
+
+      <div class="sections">
+        <section class="chapter" id="experience" aria-labelledby="experience-title">
+          <h2 id="experience-title">경력</h2>
+
+          <article class="experience-entry" id="military" aria-labelledby="military-title">
+            <h3 id="military-title">군 전산정비병</h3>
+            <p class="experience-meta">
+              <span class="experience-period"><time datetime="2020-03">2020.03</time> – <time datetime="2021-12">2021.12</time></span>
+            </p>
+            <ul class="chapter-points">
+              <li>내부망 운영 및 장애 대응</li>
+              <li>전산장비 점검·유지보수</li>
+            </ul>
+          </article>
+
+          <article class="experience-entry" id="wooriet" aria-labelledby="wooriet-title">
+            <h3 id="wooriet-title">우리아이티</h3>
+            <p class="experience-meta">
+              <span>기술혁신본부 · 네트워크 현장실습</span>
+              <span class="experience-period"><time datetime="2024-01">2024.01</time> – <time datetime="2024-02">2024.02</time></span>
+            </p>
+            <ul class="chapter-points">
+              <li>네트워크 장비 설치 지원</li>
+              <li>대학·공공기관 유지보수 현장 동행</li>
+              <li>스위칭·라우팅 실습</li>
+            </ul>
+          </article>
+
+          <article class="experience-entry" id="kwater" aria-labelledby="kwater-title">
+            <h3 id="kwater-title">한국수자원공사</h3>
+            <p class="experience-meta">
+              <span>정보통신 체험형 인턴</span>
+              <span class="experience-period"><time datetime="2026-01">2026.01</time> – <time datetime="2026-06">2026.06</time></span>
+            </p>
+            <ul class="chapter-points">
+              <li>NAC 접속 장애 복구</li>
+              <li>SCADA 통신설비 점검</li>
+              <li>Python 기반 운영 업무 자동화</li>
+            </ul>
+            <figure class="field-photo">
+              <img src="images/kwater-field-check-blurred.webp" width="1280" height="721" loading="lazy" decoding="async" alt="제어반 앞에서 노트북으로 장비 상태를 확인하는 모습">
+              <figcaption>현장 통신설비 점검</figcaption>
+            </figure>
+          </article>
+        </section>
+
+        <section class="chapter" id="projects" aria-labelledby="projects-title">
+          <h2 id="projects-title">개인 프로젝트</h2>
+          <dl class="project-list">
+            <dt>TelcoNet Sentinel</dt>
+            <dd>
+              <p class="project-meta">
+                <span class="project-summary">라우팅 장애 탐지·경로 전환 실험</span>
+                FRRouting · containerlab · Grafana
+              </p>
+              <figure class="project-screen" id="telconet-screen">
+                <button class="project-screen-button" type="button" aria-haspopup="dialog" aria-controls="project-viewer" aria-label="TelcoNet Sentinel Grafana 화면 확대">
+                  <img src="../images/projects/telconet-sentinel.webp" width="1600" height="1250" loading="lazy" decoding="async" alt="OSPF 단독과 BFD 연동의 반복 실험 결과 및 경로 전환 타임라인을 보여주는 Grafana 대시보드">
+                  <span>Grafana 화면 확대</span>
+                </button>
+                <figcaption>로컬 랩 · 우회 경로 첫 ICMP 응답 관측 시간 p95 상한<br><strong>OSPF 단독 4.058초 → BFD 연동 0.519초</strong></figcaption>
+              </figure>
+              <ul class="chapter-points">
+                <li>FRRouting 라우터 6대에 OSPF 주·백업 경로 구성</li>
+                <li>패킷 유실 장애에서 OSPF 단독·BFD 연동 각 20회 비교</li>
+                <li>라우팅 테이블과 ICMP 응답으로 백업 경로 전환 검증</li>
+              </ul>
+              <a href="https://github.com/teriyakki-jin/telconet-sentinel/blob/main/docs/EXPERIMENT_REPORT.md">실험 보고서</a>
+            </dd>
+          </dl>
+        </section>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <span>문의</span>
+      <a href="mailto:jyeg3485@gmail.com">jyeg3485@gmail.com</a>
+    </footer>
+  </main>
+
+  <dialog id="project-viewer" class="project-viewer" aria-label="프로젝트 화면 확대">
+    <form method="dialog">
+      <button type="submit" autofocus>닫기</button>
+    </form>
+    <div class="project-viewer-image"></div>
+  </dialog>
+
+  <script>
+    (() => {
+      const themeButton = document.getElementById('theme-toggle');
+      const page = document.documentElement;
+      function updateThemeButton() {
+        themeButton.textContent = page.dataset.theme === 'dark' ? '밝은 테마' : '어두운 테마';
+      }
+
+      updateThemeButton();
+      themeButton.hidden = false;
+      themeButton.addEventListener('click', () => {
+        const nextTheme = page.dataset.theme === 'dark' ? 'light' : 'dark';
+        page.dataset.theme = nextTheme;
+        updateThemeButton();
+        try { localStorage.setItem('theme', nextTheme); } catch (_) {}
+      });
+
+      const projectViewer = document.getElementById('project-viewer');
+      const projectViewerImage = projectViewer.querySelector('.project-viewer-image');
+      for (const button of document.querySelectorAll('.project-screen-button')) {
+        button.addEventListener('click', () => {
+          const preview = button.querySelector('img');
+          const screenshot = new Image();
+          screenshot.src = preview.currentSrc || preview.src;
+          screenshot.alt = preview.alt;
+          projectViewerImage.replaceChildren(screenshot);
+          projectViewer.showModal();
+          projectViewer.scrollTop = 0;
+        });
+      }
+    })();
+  </script>
+  <script src="../js/neural-bg.js" defer></script>
+  <script src="../js/star-field.js" defer></script>
+</body>
+</html>
