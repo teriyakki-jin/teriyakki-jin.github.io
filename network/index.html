@@ -113,13 +113,26 @@
                 <span class="project-summary">라우팅 장애 탐지·경로 전환 실험</span>
                 FRRouting · containerlab · Grafana
               </p>
-              <figure class="project-screen" id="telconet-screen">
-                <button class="project-screen-button" type="button" aria-haspopup="dialog" aria-controls="project-viewer" aria-label="TelcoNet Sentinel Grafana 화면 확대">
-                  <img src="/images/projects/telconet-sentinel.webp" width="1600" height="1250" loading="lazy" decoding="async" alt="OSPF 단독과 BFD 연동의 반복 실험 결과 및 경로 전환 타임라인을 보여주는 Grafana 대시보드">
-                  <span>Grafana 화면 확대</span>
-                </button>
-                <figcaption>로컬 랩 · 우회 경로 첫 ICMP 응답 관측 시간 p95 상한<br><strong>OSPF 단독 4.058초 → BFD 연동 0.519초</strong></figcaption>
-              </figure>
+              <p class="project-result">
+                로컬 랩 · 우회 경로 첫 ICMP 응답 관측 시간 p95 상한
+                <strong>OSPF 단독 4.058초 → BFD 연동 0.519초</strong>
+              </p>
+              <div class="project-screens">
+                <figure class="project-screen" id="telconet-trials">
+                  <figcaption>BFD 반복 실험</figcaption>
+                  <button class="project-screen-button" type="button" aria-haspopup="dialog" aria-controls="project-viewer" aria-label="BFD 반복 실험 화면 확대">
+                    <img src="/network/images/telconet-bfd-repeated-trials.png" width="1600" height="1700" loading="lazy" decoding="async" alt="OSPF 단독과 BFD 연동의 구성별 20회 측정 결과를 비교한 Grafana 화면">
+                    <span>Grafana 화면 확대</span>
+                  </button>
+                </figure>
+                <figure class="project-screen" id="telconet-screen">
+                  <figcaption>운영 개요 · 단일 실행 타임라인</figcaption>
+                  <button class="project-screen-button" type="button" aria-haspopup="dialog" aria-controls="project-viewer" aria-label="네트워크 운영 개요 화면 확대">
+                    <img src="/images/projects/telconet-sentinel.webp" width="1600" height="1250" loading="lazy" decoding="async" alt="토폴로지, 주·백업 경로와 단일 실행의 경로 전환 타임라인을 보여주는 Grafana 화면">
+                    <span>Grafana 화면 확대</span>
+                  </button>
+                </figure>
+              </div>
               <ul class="chapter-points">
                 <li>FRRouting 라우터 6대에 OSPF 주·백업 경로 구성</li>
                 <li>패킷 유실 장애에서 OSPF 단독·BFD 연동 각 20회 비교</li>
