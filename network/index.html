@@ -99,14 +99,14 @@
               <ol class="project-steps">
                 <li>
                   <div class="project-step">
-                    <strong>네트워크 구축</strong>
-                    <span>FRRouting 6대 · Containerlab · 3계층</span>
+                    <strong>구축</strong>
+                    <span>FRR 6대 · Containerlab · 3계층</span>
                   </div>
                 </li>
                 <li>
                   <div class="project-step">
                     <strong>경로 설계</strong>
-                    <span>OSPF · 주 경로 및 백업 경로</span>
+                    <span>OSPF · 주/백업 경로</span>
                   </div>
                 </li>
                 <li>
@@ -117,14 +117,8 @@
                 </li>
                 <li>
                   <div class="project-step">
-                    <strong>안정성 개선</strong>
-                    <span>SPOF 발견 · 이중화</span>
-                  </div>
-                </li>
-                <li>
-                  <div class="project-step">
-                    <strong>복원력 검증</strong>
-                    <span>N-1 · SRLG</span>
+                    <strong>안정성 검증</strong>
+                    <span>SPOF · 이중화 · N-1 · SRLG</span>
                   </div>
                 </li>
                 <li>
@@ -136,9 +130,9 @@
               </ol>
               <p class="project-result">
                 로컬 랩 · 우회 경로 최초 ICMP 응답 관측 시간 p95 상한
-                <strong>OSPF 단독 4.058초 → BFD 연동 0.519초</strong>
-                <span>87.21% 감소 · 구성별 20회 반복 실험</span>
-                <span>N-1 장애 시나리오 15개 · 120/120 검증 조건 통과</span>
+                <strong>4.058s → 0.519s</strong>
+                <span><strong>87.21% 감소</strong> · 구성별 20회 실험</span>
+                <span>N-1 15개 시나리오 · 120/120 검증 조건 통과</span>
               </p>
               <div class="project-screens">
                 <figure class="project-screen" id="telconet-trials">

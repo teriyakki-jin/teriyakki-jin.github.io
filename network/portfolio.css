@@ -322,8 +322,9 @@ section[id], .experience-entry {
 }
 
 .project-steps {
+  list-style-type: decimal-leading-zero;
   margin-block: 0.75rem 0.875rem;
-  padding-inline-start: 1.35rem;
+  padding-inline-start: 1.75rem;
 }
 
 .project-steps li {
@@ -359,7 +360,7 @@ section[id], .experience-entry {
   font-size: 0.8125rem;
 }
 
-.project-result strong {
+.project-result > strong {
   display: block;
   color: var(--ink);
   font-size: clamp(1.125rem, 2vw, 1.5rem);
