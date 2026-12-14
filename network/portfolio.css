@@ -386,6 +386,38 @@ section[id], .experience-entry {
   font-size: 0.875rem;
 }
 
+.project-steps {
+  margin-block: 0.75rem 0.875rem;
+  padding-inline-start: 1.35rem;
+}
+
+.project-steps li {
+  padding-block: 0.25rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.project-steps li::marker {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.project-step {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.75rem;
+}
+
+.project-step strong {
+  min-inline-size: 6.5rem;
+  font-weight: 600;
+}
+
+.project-step span {
+  font-size: 0.875rem;
+}
+
 .project-result {
   margin: 0.875rem 0;
   color: var(--muted);
@@ -395,7 +427,11 @@ section[id], .experience-entry {
 .project-result strong {
   display: block;
   color: var(--ink);
-  font-size: 1.125rem;
+  font-size: clamp(1.125rem, 2vw, 1.5rem);
+}
+
+.project-result span {
+  display: block;
 }
 
 .project-screens {
